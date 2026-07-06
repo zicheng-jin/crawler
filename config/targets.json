@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "continueAfterSuccess": true,
+    "visibleBrowser": true
+  },
+  "targets": [
+    {
+      "id": "esp-choose-matches",
+      "url": "https://fifaworldcup26.hospitality.fifa.com/us/en/choose-matches?team=ESP&quantity=1",
+      "quantity": 1,
+      "maxPrice": 2000,
+      "priority": 1,
+      "preferredCategories": [],
+      "checkIntervalMs": 8000,
+      "selectors": {
+        "buyButtons": [],
+        "quantityInput": "",
+        "proceedButtons": []
+      }
+    }
+  ]
+}

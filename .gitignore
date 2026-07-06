@@ -1,0 +1,9 @@
+node_modules/
+.env
+
+# Auth/session state can contain sensitive cookies
+auth/storageState.json
+
+# Local run outputs
+artifacts/*.png
+artifacts/*.log
